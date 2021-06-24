@@ -14,3 +14,7 @@ To enable Structured Logging and to unleash the full potential of Serilog, we us
 
 ## Serilog Sinks
 Serilog Sinks in simpler words relate to destinations for logging the data. In the packages that we are going to install to our ASP.NET Core application, Sinks for Console and File are included out of the box. That means we can write logs to Console and File System without adding any extra packages. Serilog supports various other destinations like MSSQL,SQLite, SEQ and more.
+
+
+Reference 
+https://codewithmukesh.com/blog/serilog-in-aspnet-core-3-1/
